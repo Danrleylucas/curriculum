@@ -53,8 +53,15 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <!-- EDITE AQUI: título e descrição que aparecem no Google e na aba do navegador -->
-  <title>Danrlei Lucas | Segurança da Informação</title>
-  <meta name="description" content="Danrlei Lucas: Segurança da Informação. SOC, Cloud Security, Governança, ISO/IEC 27001, LGPD, análise de riscos e resposta a incidentes.">
+  <title>Danrlei Lucas | Segurança da Informação &amp; GRC</title>
+  <meta name="description" content="Danrlei Lucas: Segurança da Informação, GRC e Infraestrutura de TI. ISO/IEC 27001, LGPD, gestão de riscos, operação de SOC, Microsoft 365, Fortinet e AWS.">
+
+  <!-- Open Graph: título e texto que aparecem ao compartilhar o link
+       no LinkedIn, WhatsApp etc. -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://danrleylucas.github.io/curriculum/">
+  <meta property="og:title" content="Danrlei Lucas | Segurança da Informação &amp; GRC">
+  <meta property="og:description" content="Danrlei Lucas: Segurança da Informação, GRC e Infraestrutura de TI. ISO/IEC 27001, LGPD, gestão de riscos, operação de SOC, Microsoft 365, Fortinet e AWS.">
 
   <!--
     FONTES (Google Fonts):
@@ -217,7 +224,11 @@
     }
 
     /* Conteúdo do hero fica acima do canvas e do gradiente */
-    .hero .container { position: relative; z-index: 2; }
+    .hero .container {
+      position: relative;
+      z-index: 2;
+      width: 100%; /* alinha o hero com as demais seções no desktop */
+    }
     .scroll-dica { z-index: 2; }
 
     .terminal-line {
@@ -557,6 +568,7 @@
     }
 
     .projeto-card p { color: var(--cinza); font-size: 0.95rem; flex-grow: 1; }
+    .projeto-card .projeto-meta { flex-grow: 0; } /* data colada ao título */
     .projeto-card p strong { color: var(--branco); }
 
     .projeto-tags { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -901,9 +913,9 @@
       </h1>
 
       <p class="sub">
-        <strong>Segurança da Informação</strong> · Operação de SOC ·
-        Cloud Security · Governança · ISO/IEC 27001 · LGPD ·
-        Análise de Riscos e Resposta a Incidentes.
+        <strong>Segurança da Informação &amp; GRC</strong> · ISO/IEC 27001 ·
+        LGPD · Gestão de Riscos · Operação de SOC · Infraestrutura
+        Microsoft 365, Entra ID, Fortinet e AWS.
       </p>
 
       <div class="hero-acoes">
@@ -928,59 +940,75 @@
       <div class="sobre-grid">
         <!-- Coluna esquerda: apresentação -->
         <div class="sobre-texto revelar">
+          <!-- EDITE AQUI: mesmo conteúdo do "Sobre" do LinkedIn -->
           <p>
-            Sou profissional de <strong>Segurança da Informação</strong>
-            com experiência em <strong>operação de SOC e governança</strong>.
-            Atualmente trabalho com análise de incidentes, monitoramento
-            contínuo e investigação de ameaças em ambientes cloud.
+            Sou profissional de <strong>Segurança da Informação e
+            Infraestrutura de TI</strong> com cerca de 6 anos de experiência
+            em governança de segurança (GRC), gestão de riscos, conformidade
+            com <strong>ISO/IEC 27001 e LGPD</strong>, operação de SOC e
+            sustentação de ambientes corporativos.
           </p>
           <p>
-            Minha visão é fortalecer a intersecção entre a
-            <strong>operação técnica</strong> e a
-            <strong>estratégia de governança</strong>: segurança que
-            funciona no dia a dia e que se sustenta em processos.
+            Hoje cuido da infraestrutura de TI e estruturo, do zero, a
+            <strong>governança de segurança</strong> de um ambiente com mais
+            de 250 usuários. Antes disso, atuei como
+            <strong>Analista de SOC</strong>, com monitoramento e resposta a
+            incidentes em ambientes cloud e on-premises.
           </p>
 
           <!-- Ferramentas do dia a dia -->
-          <p class="subtitulo-bloco">// Ferramentas do dia a dia</p>
+          <p class="subtitulo-bloco">// Ferramentas</p>
           <div class="chips">
-            <span class="chip">CrowdStrike</span>
-            <span class="chip">Proofpoint</span>
+            <span class="chip">Microsoft 365</span>
+            <span class="chip">Entra ID</span>
+            <span class="chip">Google Workspace</span>
+            <span class="chip">FortiGate</span>
             <span class="chip">FortiAnalyzer</span>
-            <span class="chip">Trend Micro</span>
-            <span class="chip">AWS</span>
-            <span class="chip">Microsoft Security</span>
+            <span class="chip">AWS (GuardDuty, WAF, IAM)</span>
+            <span class="chip">CrowdStrike</span>
+            <span class="chip">Datadog</span>
             <span class="chip">Jira Service Management</span>
+            <span class="chip">Jira Assets</span>
+            <span class="chip">Confluence</span>
+            <span class="chip">Zabbix</span>
           </div>
 
-          <!-- Certificações e formação -->
+          <!-- Certificações -->
           <p class="subtitulo-bloco">// Certificações</p>
           <div class="chips">
             <span class="chip destaque-chip">ISO/IEC 27001</span>
             <span class="chip destaque-chip">COBIT 2019</span>
             <span class="chip destaque-chip">ITIL 4</span>
             <span class="chip destaque-chip">Microsoft SC-900</span>
-            <span class="chip">CompTIA Security+ (cursando)</span>
+            <span class="chip">CompTIA Security+ (em preparação)</span>
           </div>
         </div>
 
-        <!-- Coluna direita: números estilo FIAP -->
+        <!-- Coluna direita: números dos resultados -->
         <!-- EDITE AQUI: ajuste os números quando quiser atualizar -->
         <div class="stats revelar">
           <div>
-            <div class="stat-num">5+</div>
+            <div class="stat-num">6</div>
             <div class="stat-label">Anos em TI &amp; Segurança</div>
           </div>
           <div>
-            <div class="stat-num">4</div>
-            <div class="stat-label">Certificações</div>
+            <div class="stat-num">250+</div>
+            <div class="stat-label">Usuários no ambiente atual</div>
+          </div>
+          <div>
+            <div class="stat-num">7</div>
+            <div class="stat-label">Normas de segurança, além da Política de SI</div>
           </div>
           <div>
             <div class="stat-num">R$ 916 mil</div>
             <div class="stat-label">Em ativos recuperados</div>
           </div>
           <div>
-            <div class="stat-num">25</div>
+            <div class="stat-num">4</div>
+            <div class="stat-label">Certificações</div>
+          </div>
+          <div>
+            <div class="stat-num">28</div>
             <div class="stat-label">Recomendações no LinkedIn</div>
           </div>
         </div>
@@ -989,21 +1017,21 @@
       <!-- Duas frentes de atuação: Segurança x Governança -->
       <div class="areas-grid">
         <div class="area-card revelar">
-          <h3><span>//</span>Segurança Operacional</h3>
+          <h3><span>//</span>Governança &amp; Processos</h3>
           <ul>
-            <li>Análise e detecção de ameaças em ambientes multi-cliente</li>
-            <li>Investigação e resposta a incidentes</li>
-            <li>Automação de fluxos operacionais de segurança</li>
-            <li>Gestão de credenciais privilegiadas e controle de acessos</li>
+            <li>Política de Segurança e normas alinhadas à ISO/IEC 27001:2022</li>
+            <li>Gestão de riscos, controles e conformidade com a LGPD</li>
+            <li>Due diligence de fornecedores para diagnóstico de gaps e riscos</li>
+            <li>ITSM no Jira: SLA, automações e fluxos de aprovação</li>
           </ul>
         </div>
         <div class="area-card revelar">
-          <h3><span>//</span>Governança &amp; Processos</h3>
+          <h3><span>//</span>Segurança &amp; Infraestrutura</h3>
           <ul>
-            <li>Implementação e manutenção de controles ISO/IEC 27001</li>
-            <li>Conformidade com LGPD e mapeamento de requisitos regulatórios</li>
-            <li>Auditorias de segurança, análise de riscos e reformulação de processos</li>
-            <li>Documentação de políticas e boas práticas alinhadas a COBIT e ITIL</li>
+            <li>Triagem, investigação e resposta a incidentes</li>
+            <li>Gestão de identidades e acessos (IAM) no Microsoft 365 e Entra ID</li>
+            <li>Administração de firewall Fortinet, Google Cloud e Google Workspace</li>
+            <li>Gestão de ativos de TI no Jira Assets</li>
           </ul>
         </div>
       </div>
@@ -1021,32 +1049,33 @@
       <span class="etiqueta">02 / EXPERIÊNCIA</span>
       <h2 class="titulo-secao">Trajetória</h2>
 
-      <!--
-        NOTA: a experiência atual está sem o nome da empresa de
-        propósito (material público). Para incluir, basta trocar
-        o texto da linha .exp-empresa abaixo.
-      -->
+      <!-- EDITE AQUI: cada bloco .exp-item é um cargo (o mais recente
+           fica no topo). Textos baseados no LinkedIn. -->
       <div class="exp-item revelar">
         <span class="exp-periodo">JUL 2026 - ATUAL · SÃO PAULO</span>
         <h3 class="exp-cargo">Analista de Infraestrutura de TI</h3>
-        <p class="exp-empresa">Housi Serviços Digitais</p>
+        <p class="exp-empresa">Housi</p>
         <p class="exp-desc">
-          Administração, sustentação e evolução da infraestrutura de TI
-          corporativa. Administração de Microsoft 365, identidades e acessos
-          (IAM), infraestrutura Fortinet, gestão de chamados Jira, implementação
-          de automações e controles de segurança alinhados à ISO/IEC 27001.
+          Responsável pela infraestrutura de TI e pela estruturação, do zero,
+          da governança de Segurança da Informação em um ambiente com mais de
+          250 usuários: Política de SI e 7 normas, ITSM no Jira Service
+          Management, gestão de ativos no Jira Assets e due diligence de
+          fornecedores. Gestão de acessos no Microsoft 365 e Entra ID,
+          firewall Fortinet, Google Cloud e Google Workspace.
         </p>
       </div>
 
       <div class="exp-item revelar">
         <span class="exp-periodo">JAN 2026 - JUL 2026 · SÃO PAULO · REMOTO</span>
         <h3 class="exp-cargo">Analista de SOC</h3>
-        <p class="exp-empresa">Darede</p>
+        <p class="exp-empresa">Darede (AWS Consulting Partner)</p>
         <p class="exp-desc">
-          Atuação no monitoramento, detecção e resposta a incidentes de
-          segurança, realizando triagem e investigação de alertas,
-          análise de logs e correlação de eventos em ambientes cloud e
-          on-premises, em operação multi-cliente.
+          Triagem, investigação e resposta a incidentes em ambientes cloud e
+          on-premises. Análise de alertas em AWS (GuardDuty, WAF, CloudWatch
+          e IAM), detecção em endpoints com CrowdStrike e Trend Micro e
+          correlação de eventos em Datadog, FortiAnalyzer e Microsoft.
+          Gestão de credenciais privilegiadas e apoio à criação de
+          playbooks.
         </p>
       </div>
 
@@ -1055,10 +1084,11 @@
         <h3 class="exp-cargo">Analista de Suporte Jr.</h3>
         <p class="exp-empresa">Multilaser Industrial S/A</p>
         <p class="exp-desc">
-          Suporte técnico com envolvimento direto em rotinas de segurança
-          da informação: apoio ao monitoramento de alertas, análise de
-          incidentes e investigação de eventos em endpoints. Liderança de
-          projetos de processos, automação e integração SOC ↔ Jira.
+          Suporte técnico corporativo com participação direta nas rotinas de
+          segurança, junto ao time de SOC: tratamento de alertas em endpoints
+          com CrowdStrike e Proofpoint, apoio à investigação de incidentes
+          com Datadog e FortiAnalyzer e procedimentos alinhados à
+          ISO/IEC 27001.
         </p>
       </div>
 
@@ -1067,9 +1097,10 @@
         <h3 class="exp-cargo">Analista de Suporte de TI</h3>
         <p class="exp-empresa">Atos</p>
         <p class="exp-desc">
-          Suporte técnico de campo e helpdesk em ambiente corporativo,
-          com foco na sustentação de estações de trabalho, servidores e
-          sistemas empresariais.
+          Suporte de campo e helpdesk em ambiente Microsoft: usuários e
+          permissões no Active Directory, Google Workspace, sustentação de
+          estações e servidores de arquivos, backup com Acronis e suporte a
+          sistemas corporativos (SAP).
         </p>
       </div>
 
@@ -1078,9 +1109,9 @@
         <h3 class="exp-cargo">Estagiário de TI</h3>
         <p class="exp-empresa">Centro de Educação Tecnológica do Amazonas (CETAM)</p>
         <p class="exp-desc">
-          Suporte técnico Nível 1 (N1) a usuários, em demandas de
-          hardware, software e rede. Apoio na manutenção da
-          infraestrutura de TI e troubleshooting de equipamentos.
+          Suporte técnico N1: usuários e acessos no Active Directory, Google
+          Workspace e Microsoft 365, monitoramento com Zabbix, suporte a
+          firewall pfSense e manutenção de estações, redes e cabeamento.
         </p>
       </div>
 
@@ -1088,7 +1119,7 @@
       <p class="subtitulo-bloco" style="margin-top: 64px; margin-bottom: 32px;">// FORMAÇÃO ACADÊMICA</p>
 
       <div class="exp-item revelar">
-        <span class="exp-periodo">MAR 2025 - JAN 2026 · PÓS-GRADUAÇÃO</span>
+        <span class="exp-periodo">MAR 2025 - FEV 2026 · PÓS-GRADUAÇÃO</span>
         <h3 class="exp-cargo">MBA em Gestão Estratégica e Liderança</h3>
         <p class="exp-empresa">FIAP</p>
       </div>
@@ -1097,6 +1128,12 @@
         <span class="exp-periodo">FEV 2020 - 2022 · GRADUAÇÃO</span>
         <h3 class="exp-cargo">Tecnólogo em Segurança da Informação</h3>
         <p class="exp-empresa">Martha Falcão Wyden</p>
+      </div>
+
+      <div class="exp-item revelar">
+        <span class="exp-periodo">JAN 2021 - JUN 2022 · ENSINO TÉCNICO</span>
+        <h3 class="exp-cargo">Técnico em Informática</h3>
+        <p class="exp-empresa">FUCAPI</p>
       </div>
     </div>
   </section>
@@ -1115,47 +1152,63 @@
       <div class="projetos-grid">
         <article class="projeto-card revelar">
           <span class="projeto-num">// 01</span>
-          <h3>Implementação Jira Service Management — Portal de Chamados Housi</h3>
-          <p class="projeto-meta">SET–NOV 2025 · HOUSI SERVIÇOS DIGITAIS</p>
+          <h3>Automação do Ciclo de Vida de TI: Portal, Slack e Jira Assets</h3>
+          <p class="projeto-meta">NOV - DEZ 2026 · HOUSI</p>
           <p>
-            Estruturei e lancei o Portal de Chamados da Housi do zero: workflow
-            automatizado com 6 status, 6 automações inteligentes (boas-vindas
-            automáticas, lembretes de 12h, auto-fechamento após 3 dias), SLA de
-            72h e 6 filas dinâmicas por JQL. Implementei sincronização de
-            hierarquia organizacional via Confluence + Python API para manter
-            contexto da empresa sempre atualizado. Sistema suporta três fluxos
-            principais: Admissão, Desligamento e Onboarding de Terceirizados.
-            <strong>Resultado: portal de suporte totalmente automatizado, reduzindo
-            atividades manuais em 85% e escalável para crescimento da empresa.</strong>
+            Integração do portal de chamados, do Slack e do Jira Assets em um
+            fluxo só. Na admissão, a TI valida os dados e os acessos, e só
+            então a automação cria o e-mail, libera o que foi marcado e
+            cadastra o colaborador. Nos equipamentos, o Jira impede cadastro
+            duplicado e vincula o item à pessoa. No desligamento, lista o que
+            deve ser recolhido e alerta sobre linhas ativas.
+            <strong>Resultado: acesso só nasce depois de validado, com
+            registro de quem validou e quando, e inventário sempre
+            vinculado ao colaborador.</strong>
           </p>
           <div class="projeto-tags">
-            <span>JIRA SERVICE MANAGEMENT</span><span>AUTOMATION</span><span>PORTAL DE SUPORTE</span><span>CONFIG AVANÇADA</span><span>PYTHON</span>
+            <span>JIRA ASSETS</span><span>SLACK</span><span>AUTOMAÇÃO</span><span>GESTÃO DE ACESSOS</span><span>ITAM</span>
           </div>
         </article>
 
         <article class="projeto-card revelar">
           <span class="projeto-num">// 02</span>
-          <h3>Implementação de Normas de Segurança da Informação — ISO/IEC 27001</h3>
-          <p class="projeto-meta">AGO–OUT 2025 · HOUSI SERVIÇOS DIGITAIS</p>
+          <h3>Política de Segurança da Informação e 7 Normas</h3>
+          <p class="projeto-meta">AGO - OUT 2026 · HOUSI</p>
           <p>
-            Criei suite completa de Política de Segurança da Informação e 5 Normas
-            de Segurança corporativas, alinhadas à ISO/IEC 27001:2022 e LGPD,
-            estabelecendo estrutura robusta de governança em toda a empresa.
-            Todas as documentações seguem padrão corporativo com conformidade
-            regulatória integrada e preparadas para auditoria.
-            <strong>Resultado: framework de segurança documentado e auditável,
-            pronto para certificação ISO 27001 e atendimento a requisitos
-            regulatórios.</strong>
+            Coordenação, com a gestão de TI, da Política de Segurança e de 7
+            normas operacionais alinhadas à ISO/IEC 27001:2022 e à LGPD,
+            entre elas gestão de incidentes, acessos, terceiros, suporte e
+            continuidade de negócios. Diagnóstico de gaps por due diligence e
+            testes com simulação de incidente e de acessos.
+            <strong>Resultado: documentos aprovados formalmente pela
+            diretoria e publicados para todos os colaboradores.</strong>
           </p>
           <div class="projeto-tags">
-            <span>ISO 27001</span><span>GOVERNANÇA</span><span>LGPD</span><span>COMPLIANCE</span><span>BOAS PRÁTICAS</span>
+            <span>ISO 27001</span><span>LGPD</span><span>GRC</span><span>DUE DILIGENCE</span>
           </div>
         </article>
 
         <article class="projeto-card revelar">
           <span class="projeto-num">// 03</span>
+          <h3>Gestão de Chamados no Jira Service Management</h3>
+          <p class="projeto-meta">JUL - AGO 2026 · HOUSI</p>
+          <p>
+            Análise dos processos, desenho da solução e implantação do
+            ambiente de chamados para mais de 250 usuários: workflows, SLA,
+            automação do primeiro atendimento e do direcionamento, fluxos de
+            aprovação, gestão de acessos e Portal de Chamados.
+            <strong>Resultado: atendimento padronizado e rastreável, com
+            menos atividades manuais e controle de SLA.</strong>
+          </p>
+          <div class="projeto-tags">
+            <span>JIRA SERVICE MANAGEMENT</span><span>ITSM</span><span>SLA</span><span>AUTOMAÇÃO</span>
+          </div>
+        </article>
+
+        <article class="projeto-card revelar">
+          <span class="projeto-num">// 04</span>
           <h3>Integração SOC ↔ Jira e Processo de Detecção</h3>
-          <p class="projeto-meta">SET–OUT 2025 · MULTILASER</p>
+          <p class="projeto-meta">SET - OUT 2025 · MULTILASER</p>
           <p>
             Transformei um processo manual baseado em e-mail em um fluxo
             automatizado com visibilidade em tempo real: cada detecção
@@ -1172,9 +1225,9 @@
         </article>
 
         <article class="projeto-card revelar">
-          <span class="projeto-num">// 04</span>
+          <span class="projeto-num">// 05</span>
           <h3>Gestão de Processos: MicroTech</h3>
-          <p class="projeto-meta">SET 2024 – MAR 2025 · MULTILASER (SP · MG · AM)</p>
+          <p class="projeto-meta">SET 2024 - MAR 2025 · MULTILASER (SP · MG · AM)</p>
           <p>
             Mapeamento, padronização e documentação de todos os processos
             do setor de Microinformática em conformidade com a
@@ -1190,9 +1243,9 @@
         </article>
 
         <article class="projeto-card revelar">
-          <span class="projeto-num">// 05</span>
+          <span class="projeto-num">// 06</span>
           <h3>Recuperação de Ativos de Desktop e Notebook</h3>
-          <p class="projeto-meta">FEV–DEZ 2024 · MULTILASER (MANAUS · EXTREMA)</p>
+          <p class="projeto-meta">FEV - DEZ 2024 · MULTILASER (MANAUS · EXTREMA)</p>
           <p>
             Criação de um fluxo estruturado de diagnóstico e manutenção
             preventiva onde antes não havia processo formal, incluindo
@@ -1207,9 +1260,9 @@
         </article>
 
         <article class="projeto-card revelar">
-          <span class="projeto-num">// 06</span>
+          <span class="projeto-num">// 07</span>
           <h3>Monitoramento de Redes com Zabbix</h3>
-          <p class="projeto-meta">ABR–JUL 2020 · CETAM</p>
+          <p class="projeto-meta">ABR - JUL 2020 · CETAM</p>
           <p>
             Implantação de monitoramento de rede com Zabbix em escolas
             técnicas do CETAM: instalação e configuração do servidor,
@@ -1243,88 +1296,86 @@
       <div class="recs-grid">
         <article class="rec-card revelar">
           <p class="rec-texto">
-            Tive a oportunidade de supervisionar Danrlei em um contexto
-            voltado à Segurança da Informação: um profissional
-            comprometido, analítico e altamente alinhado às boas práticas
-            de um ambiente de SOC. Demonstrou forte capacidade em
-            monitoramento contínuo de eventos, análise de logs e
-            identificação de incidentes, com atenção aos detalhes e senso
-            crítico apurado.
+            Trabalho com o Danrlei há alguns meses, e posso dizer que o Danrlei é uma pessoa excepcional e um profissional esplêndido.<br><br>
+            Além das evidentes capacidades e conhecimentos técnicos (Hard Skills), o Danrlei tem um caráter incrível. É disciplinado, diligente e extremamente organizado.<br><br>
+            Faz o que tem que fazer, e faz com excelência.<br><br>
+            Tem conhecimento sólido de segurança da informação, governança, suporte e infraestrutura.<br><br>
+            Tudo isso culmina em uma pessoa que, desde os primeiros momentos que foi colocada em um ambiente caótico e acelerado de startup, não só adaptou-se rapidamente, como também proporcionou melhorias que afetaram positivamente o dia a dia da equipe.
+          </p>
+          <p class="rec-autor">Lucas Sodré</p>
+          <p class="rec-funcao">// Analista de Infraestrutura de TI · Supervisionou Danrlei</p>
+        </article>
+
+        <article class="rec-card revelar">
+          <p class="rec-texto">
+            Tive a oportunidade de supervisionar Danrlei Lucas em um contexto voltado à Segurança da Informação, e posso afirmar que ele se destaca como um profissional comprometido, analítico e altamente alinhado às boas práticas de um ambiente de SOC (Security Operations Center).<br><br>
+            Danrlei demonstrou forte capacidade em monitoramento contínuo de eventos de segurança, análise de logs e identificação de possíveis incidentes, sempre com atenção aos detalhes e senso crítico apurado. Sua atuação em processos de resposta a incidentes foi consistente, seguindo procedimentos estruturados e contribuindo para a mitigação de riscos de forma eficaz.<br><br>
+            [...]
           </p>
           <p class="rec-autor">Estéfane Silva</p>
-          <p class="rec-funcao">// IAM Governance · Supervisionou Danrlei diretamente</p>
+          <p class="rec-funcao">// Identity &amp; Access Management · IAM Governance · Supervisionou Danrlei</p>
         </article>
 
         <article class="rec-card revelar">
           <p class="rec-texto">
-            Trabalhei com Danrlei na operação de SOC e sempre observei
-            dedicação além das responsabilidades. Aprendeu com rapidez e
-            logo estava autônomo para analisar e responder a eventos de
-            segurança. Demonstrou ótimo entendimento dos fundamentos, base
-            para uma proatividade assertiva em melhorias da operação e
-            desenvolvimento de playbooks.
+            Trabalhei com Danrlei na operação de SOC e posso afirmar que sempre observei dedicação para com as responsabilidades além de demonstrar se adaptar a novas situações, aprendeu com rapidez e logo estava autônomo para analisar e responder a eventos de segurança para identificar potenciais incidentes em seu plantão.<br><br>
+            Destaco que também demonstrou um ótimo entendimento dos fundamentos de segurança que foram sua base para uma proatividade assertiva em melhorias da operação, desenvolvimento de playbooks e trabalho em equipe. Se tornando apto rapidamente para direcionar ações e processos a novos colegas de equipe.
           </p>
           <p class="rec-autor">Danilo Santos</p>
-          <p class="rec-funcao">// Analista de Segurança Cibernética · Incident Response</p>
+          <p class="rec-funcao">// Incident Response &amp; Threat Detection Analyst</p>
         </article>
 
         <article class="rec-card revelar">
           <p class="rec-texto">
-            Danrlei participou comigo de uma implantação de software em
-            Manaus e teve um papel muito importante. Se capacitou
-            rapidamente no novo sistema, colocou a mão na massa desde o
-            início e ainda se preocupou em replicar o conhecimento para
-            os colegas. Hoje temos uma operação saudável, e sou muito
-            grato pela sua contribuição!
+            O Danrlei trata-se de um profissional extremamente responsável, atento aos detalhes e comprometido com suas atividades. Sempre demonstrou grande dedicação, não medindo esforços para fazer o que é correto e para entregar tudo aquilo que lhe foi solicitado, com qualidade, profissionalismo e desempenho, dentro dos prazos estabelecidos.<br><br>
+            Além disso, é uma pessoa curiosa e inteligente, com genuína vontade de aprender continuamente e de evoluir profissionalmente. Essa postura faz com que esteja sempre buscando novos conhecimentos e formas de contribuir de maneira positiva para o ambiente de trabalho e para os resultados da equipe.<br><br>
+            Pela sua ética, empenho e capacidade de aprendizado, acredito que o Danrlei será um excelente acréscimo para qualquer equipe ou organização que venha a contratá-lo. Recomendo-o com total confiança.
+          </p>
+          <p class="rec-autor">Gustavo Trazzi Penaloza</p>
+          <p class="rec-funcao">// Analista de Segurança da Informação</p>
+        </article>
+
+        <article class="rec-card revelar">
+          <p class="rec-texto">
+            É raro encontrar talentos como o Danrlei.<br><br>
+            Tenho o prazer de trabalhar com ele há anos na Indústria, colaborando na equipe de Tecnologia da informação.<br><br>
+            Ele habilmente cumpriu o papel de Analista de Suporte Jr na equipe de Operações da Multilaser Industrial Ltda.<br><br>
+            Fiquei particularmente impressionado com sua habilidade para lidar com os clientes mais difíceis - sem esforço. Essa habilidade, muitas vezes leva anos para se desenvolver entre os profissionais de atendimento/suporte, mas para ele isso é natural em seu dia-a-dia.
+          </p>
+          <p class="rec-autor">Rafael Torquato</p>
+          <p class="rec-funcao">// Senior Infrastructure Engineer · SRE &amp; DevOps</p>
+        </article>
+
+        <article class="rec-card revelar">
+          <p class="rec-texto">
+            Danrlei participou comigo de uma implantação de software em Manaus, e teve um papel muito importante<br><br>
+            Ele se capacitou rapidamente no novo sistema, colocou a mão na massa desde o início e ainda se preocupou em replicar o conhecimento para os colegas, sempre com muito empenho<br><br>
+            Hoje temos uma operação saudável, e sou muito grato pela sua contribuição!
           </p>
           <p class="rec-autor">Victor Paschoalino</p>
           <p class="rec-funcao">// Tech Lead · Grupo Multi</p>
         </article>
 
-        <article class="rec-card revelar">
+        <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Trabalhar com o Danrlei Lucas é ter a certeza de suporte
-            técnico de qualidade e parceria. Ele foi fundamental para o
-            time de TI, demonstrando uma proatividade rara e um domínio
-            técnico que se destaca. Não apenas resolve problemas, mas
-            compartilha conhecimento, elevando o nível de todos ao redor.
-            Recomendo-o sem hesitação!
+            Trabalhar com o Danrlei Lucas é ter a certeza de suporte técnico de qualidade e parceria. Ele foi fundamental para o time de TI, demonstrando uma proatividade rara e um domínio técnico que se destaca. O Danrlei não apenas resolve problemas, mas compartilha conhecimento, elevando o nível de todos ao redor. Sua atuação foi crucial para garantirmos entregas dentro do prazo e com excelência técnica. É um profissional que entrega muito além do esperado. Recomendo-o sem hesitação!
           </p>
           <p class="rec-autor">Andre Cabral</p>
-          <p class="rec-funcao">// Engenheiro da Qualidade · SGQ</p>
-        </article>
-
-        <article class="rec-card revelar">
-          <p class="rec-texto">
-            Um parceiro de time confiável e extremamente colaborativo.
-            Sempre disposto a ajudar, compartilhar conhecimento e buscar
-            as melhores soluções. Sua postura profissional faz muita
-            diferença no dia a dia do time.
-          </p>
-          <p class="rec-autor">Frederico de Jesus Almeida</p>
-          <p class="rec-funcao">// SAP Basis &amp; Security · Cloud</p>
-        </article>
-
-        <article class="rec-card revelar">
-          <p class="rec-texto">
-            O Danrlei trata-se de um profissional extremamente
-            responsável, atento aos detalhes e comprometido. Sempre
-            demonstrou grande dedicação, entregando com qualidade e
-            dentro dos prazos. Pela sua ética, empenho e capacidade de
-            aprendizado, será um excelente acréscimo para qualquer
-            organização. Recomendo-o com total confiança.
-          </p>
-          <p class="rec-autor">Gustavo Trazzi Penaloza</p>
-          <p class="rec-funcao">// Analista de Testes/QA · Multilaser</p>
+          <p class="rec-funcao">// Coordenador da Qualidade</p>
         </article>
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Trabalho com Danrlei por mais de um ano e posso dizer que é
-            um profissional muito comprometido e organizado. Sempre
-            entregou resultados de alta qualidade e teve um papel
-            fundamental em projetos importantes do time. Recomendo
-            fortemente seu trabalho.
+            Um profissional que não mede esforços para que tudo esteja bem e atendido.<br><br>
+            Entrega com excelência e eficácia.
+          </p>
+          <p class="rec-autor">Vanessa Novoa</p>
+          <p class="rec-funcao">// Coordenadora de Compras</p>
+        </article>
+
+        <article class="rec-card revelar rec-extra">
+          <p class="rec-texto">
+            Trabalho com Danrlei por mais de um ano e posso dizer que é um profissional muito comprometido e organizado. Sempre entregou resultados de alta qualidade e teve um papel fundamental em projetos importantes do time. Recomendo fortemente seu trabalho.
           </p>
           <p class="rec-autor">Danilo Silva</p>
           <p class="rec-funcao">// Analista de Projetos · Infraestrutura de TI</p>
@@ -1332,11 +1383,7 @@
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Danrlei é um Excelente Profissional, com ótimos conhecimentos
-            e desempenho. Totalmente assíduo, responsável, sempre cumpria
-            os procedimentos da empresa. Atendia o setor de RH sempre com
-            respeito e dedicação em entregar excelentes resultados, e
-            está sempre disposto a ajudar os colegas de trabalho.
+            Danrlei e um Excelente Profissional, com ótimos conhecimentos e desempenho. Totalmente assíduo, responsável, sempre cumpria os procedimentos da empresa e solicitações recomendadas. Danrlei atendia o setor de RH em algumas atividades e necessidades sempre com respeito e dedicação em entregar excelentes resultados, sempre está disposto ajudar os colegas de trabalho para que juntos pudessem alcançar excelentes resultados.
           </p>
           <p class="rec-autor">Joziane Oliveira</p>
           <p class="rec-funcao">// Coordenadora de RH</p>
@@ -1344,10 +1391,15 @@
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Danrlei é o tipo de profissional Hands On, está sempre pronto
-            para lhe atender e, mesmo quando não consegue de pronto
-            atendimento, ele busca a solução para a situação. Entende
-            bastante da área e faz seu trabalho de forma eficiente.
+            Um parceiro de time confiável e extremamente colaborativo. Sempre disposto a ajudar, compartilhar conhecimento e buscar as melhores soluções. Sua postura profissional faz muita diferença no dia a dia do time.
+          </p>
+          <p class="rec-autor">Frederico de Jesus Almeida</p>
+          <p class="rec-funcao">// SAP Basis &amp; Security · Cloud</p>
+        </article>
+
+        <article class="rec-card revelar rec-extra">
+          <p class="rec-texto">
+            Danrlei é o tipo de profissional Hands On, está sempre pronto para lhe atender e mesmo que não consigo de pronto atendimento ele busca a solução para a situação. Entende bastante da área e faz seu trabalho de forma eficiente.
           </p>
           <p class="rec-autor">Sula Oliveira</p>
           <p class="rec-funcao">// Strategic Sourcing · Purchasing Specialist</p>
@@ -1355,11 +1407,8 @@
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Danrlei é daqueles profissionais que fazem a diferença:
-            determinado, ágil e sempre pronto para ajudar. Seu foco nos
-            detalhes e a dedicação para entregar com qualidade são
-            impressionantes. É assim que o conheço no dia a dia e tenho
-            muito orgulho de trabalhar ao seu lado!
+            Danrlei é daqueles profissionais que fazem a diferença: determinado, ágil e sempre pronto para ajudar. Seu foco nos detalhes e a dedicação para entregar com qualidade são impressionantes.<br><br>
+            É assim que o conheço no dia a dia e tenho muito orgulho de trabalhar ao seu lado!
           </p>
           <p class="rec-autor">Camila Sena</p>
           <p class="rec-funcao">// Supervisora de Segurança do Trabalho</p>
@@ -1367,79 +1416,50 @@
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Danrlei se destaca por sua notável capacidade de resolução de
-            problemas e busca por soluções eficientes. É proativo,
-            tomando a frente para guiar o time em situações desafiadoras
-            e garantindo que todos aprendam no processo. Lida com as
-            tarefas cotidianas com maestria, contribuindo
-            significativamente para a eficiência da equipe.
+            É um prazer recomendar Danrlei Lucas Oliveira, com quem trabalhei no Grupo Multi por quase um ano. Como Analista de Suporte Júnior, Danrlei se destaca por sua notável capacidade de resolução de problemas e busca por soluções eficientes.<br><br>
+            Ele é proativo, tomando a frente para guiar o time em situações desafiadoras e garantindo que todos aprendam no processo. Danrlei lida com as tarefas cotidianas de um analista de suporte com maestria, contribuindo significativamente para a eficiência da equipe.<br><br>
+            Recomendo Danrlei sem hesitação para qualquer oportunidade que exija um profissional dedicado, proativo e com forte habilidade em suporte técnico e resolução de problemas.
           </p>
           <p class="rec-autor">Gerson Silva</p>
-          <p class="rec-funcao">// Analista de Sistemas · Front-end</p>
+          <p class="rec-funcao">// Analista de Sistemas Jr</p>
         </article>
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Tive o privilégio de trabalhar ao lado do Danrlei e posso
-            afirmar com total segurança que é um profissional
-            extremamente competente, comprometido e proativo. Além do
-            conhecimento técnico, se destaca pela responsabilidade, pela
-            facilidade no trabalho em equipe e pela capacidade de
-            resolver problemas com agilidade.
+            Tive o privilégio de trabalhar ao lado do Danrlei e posso afirmar com total segurança que ele é um profissional extremamente competente, comprometido e proativo. Sempre disposto a colaborar, somar e buscar as melhores soluções, o Danrlei é daqueles profissionais que fazem a diferença no time. Além do conhecimento técnico, ele se destaca pela responsabilidade, pela facilidade no trabalho em equipe e pela capacidade de se adaptar e resolver problemas com agilidade. Sem dúvidas, será um grande diferencial em qualquer empresa ou projeto que ele fizer parte.
           </p>
           <p class="rec-autor">Vitor Segantine</p>
-          <p class="rec-funcao">// Operações de TI e Infraestrutura · Respondia a Danrlei</p>
+          <p class="rec-funcao">// Operações de TI e Infraestrutura</p>
         </article>
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Tive a oportunidade de trabalhar lado a lado com Danrlei e
-            posso afirmar que ele é um excelente profissional e um colega
-            de equipe excepcional. Sua capacidade de se relacionar bem
-            com todos e sua disposição em ajudar sempre que necessário
-            fazem dele um grande parceiro. Recomendo-o de olhos fechados!
+            Tive a oportunidade de trabalhar lado a lado com Danrlei e posso afirmar que ele é um excelente profissional e um colega de equipe excepcional. Sua capacidade de se relacionar bem com todos e sua disposição em ajudar sempre que necessário fazem dele um grande parceiro. Recomendo-o de olhos fechados!
           </p>
           <p class="rec-autor">Thiago Ramalho</p>
-          <p class="rec-funcao">// Data Analyst · Power BI · Python · SQL</p>
+          <p class="rec-funcao">// Analista de Dados e Operações</p>
         </article>
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            É raro encontrar talentos como o Danrlei. Tenho o prazer de
-            trabalhar com ele há anos na indústria, colaborando na equipe
-            de Tecnologia da Informação. Fiquei particularmente
-            impressionado com sua habilidade para lidar com os clientes
-            mais difíceis.
-          </p>
-          <p class="rec-autor">Rafael Torquato</p>
-          <p class="rec-funcao">// Senior Infrastructure Engineer · SRE &amp; DevOps</p>
-        </article>
-
-        <article class="rec-card revelar rec-extra">
-          <p class="rec-texto">
-            Ótimo profissional, sempre de bom humor, tranquilo, faz a
-            mais do que suas obrigações, procurando sempre se atualizar
-            na área de informática realizando um trabalho com excelência.
+            Ótimo profissional, sempre de bom humor, tranquilo, faz a mais do que suas obrigações, procurando sempre se atualizar na área de informática realizando um trabalho com excelência.
           </p>
           <p class="rec-autor">Kevlan Betto</p>
-          <p class="rec-funcao">// Full Stack · Python · React · Node</p>
+          <p class="rec-funcao">// Desenvolvedor Full Stack</p>
         </article>
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Danrlei is a very developed and competent professional, his
-            skills are of great value to our company, always prompt,
-            never hesitates to provide his services when requested.
+            Danrlei is a very developed and competent professional, his skills are of great value to our company, always prompt, never hesitates to provide his services when requested.
           </p>
           <p class="rec-autor">Marcelo Matos</p>
-          <p class="rec-funcao">// Analista de Engenharia · WATTS / GrupoMulti</p>
+          <p class="rec-funcao">// Analista de Engenharia de Produto · Grupo Multi</p>
         </article>
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Danrlei tem perfil diferenciado. Está sempre disposto a
-            ajudar e tem foco na entrega de qualidade. Tem clareza na
-            comunicação, e assertividade nas soluções propostas.
+            Danrlei tem perfil diferenciado.<br><br>
+            Está sempre disposto a ajudar e tem foco na entrega de qualidade. Tem clareza na comunicação, e assertividade nas soluções propostas.
           </p>
           <p class="rec-autor">Reinaldo Plácido</p>
           <p class="rec-funcao">// Líder Técnico</p>
@@ -1447,33 +1467,25 @@
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Danrlei se destacou pela proatividade, desempenho, agilidade
-            e boas práticas de solução e segurança da informação,
-            receptivo ao feedback e continuamente disposto a aprender.
-            Sempre demonstrando um trabalho ético e de qualidade,
-            demonstrou excelência na empresa.
+            Escrevo aqui para recomendar Danrlei Oliveira no campo da Tecnologia da Informação (TI). Trabalhamos juntos na Multilaser.<br><br>
+            Danrlei se destacou pela proatividade, desempenho, agilidade e boas práticas de solução e segurança da informação, receptivo ao feedback, continuamente disposto a aprender e buscando cada vez mais o conhecimento acadêmico, aumentando suas habilidades. Sempre demonstrando um trabalho ético e de qualidade, Danrlei demonstrou excelência na Empresa.<br><br>
+            Tenho certeza que ele pode desempenhar com excelência qualquer atividade referente a TI.
           </p>
           <p class="rec-autor">Isac Nascimento</p>
-          <p class="rec-funcao">// Engenheiro de Teste · MBA Gestão de Projetos</p>
+          <p class="rec-funcao">// Engenheiro de Teste</p>
         </article>
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            O Danrlei possui fortes competências técnicas e uma excelente
-            visão estratégica, possui qualidades fundamentais em qualquer
-            organização.
+            Um profissional dedicado, atencioso, exemplar, sempre buscando aprender mais e disposto a ajuda os colegas de trabalho.
           </p>
-          <p class="rec-autor">Débora Sousa</p>
-          <p class="rec-funcao">// Analista de Projetos Sênior</p>
+          <p class="rec-autor">Cynthia Sawaya de Andrada e Silva</p>
+          <p class="rec-funcao">// LGPD · Power BI · Data Science</p>
         </article>
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Excelente profissional. Muito competente em suas atribuições,
-            sempre procurando desenvolver seu conhecimento e técnica
-            através de novas capacitações. Capacidade para trabalhar em
-            equipe de maneira harmoniosa, organização do ambiente de
-            trabalho e proatividade.
+            Danrlei é um excelente profissional. Muito competente em suas atribuições, sempre procurando desenvolver seu conhecimento e técnica através de novas capacitações. Pude observar em convivência com o Danrlei sua capacidade para trabalhar em equipe de maneira harmoniosa, organização do ambiente de trabalho e proatividade.
           </p>
           <p class="rec-autor">Gabriel Castillo</p>
           <p class="rec-funcao">// Support Technician</p>
@@ -1481,17 +1493,15 @@
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Educado, comprometido e com grande espírito de equipe. Essas
-            são umas das inúmeras qualidades que Danrlei possui.
-            Profissional com grande potencial a ser explorado.
+            O Danrlei possui fortes competências técnicas e uma excelente visão estratégica, possui qualidades fundamentais em qualquer organização.
           </p>
-          <p class="rec-autor">Enderson Valente Teixeira</p>
-          <p class="rec-funcao">// Especialista SAP S/4HANA</p>
+          <p class="rec-autor">Débora Sousa</p>
+          <p class="rec-funcao">// Analista de Projetos Sênior</p>
         </article>
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Profissional dedicado e responsável.
+            Profissional dedicado e responsável
           </p>
           <p class="rec-autor">Jason Lanaro, MBA</p>
           <p class="rec-funcao">// Supervisor de Suporte de TI · Supervisionou Danrlei</p>
@@ -1499,25 +1509,23 @@
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Tive o prazer de trabalhar com o Danrlei que, mais do que um
-            profissional super competente e dedicado, é também uma pessoa
-            fenomenal. Prestativo e paciente com a equipe, ajudava a
-            todos, realiza as atividades e sempre tentava ir além,
-            idealizando e trazendo novas sugestões e ideias. Ótima
-            adição para qualquer time!!
+            Educado, comprometido e com grande espírito de equipe. Essas são umas das inúmeras qualidades que Danrlei possui. Profissional com grande potencial a ser explorado.
           </p>
-          <p class="rec-autor">Lúcio Matheus Ferreira do Rêgo</p>
-          <p class="rec-funcao">// SIG · Supervisionou Danrlei diretamente</p>
+          <p class="rec-autor">Enderson Valente Teixeira</p>
+          <p class="rec-funcao">// Especialista SAP S/4HANA</p>
         </article>
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            O Danrlei é um técnico em informática comprometido, proativo
-            e em constante evolução! Tem muita facilidade em aprender e
-            está sempre disposto a novos desafios. Destaca-se em
-            atendimento ao usuário pois é muito educado e atencioso.
-            Recomendo pois acredito que ele possa agregar valor em
-            qualquer empresa em que ele passar.
+            Tive o prazer de trabalhar com o Danrlei que, mais do que um profissional super competente e dedicado, é também uma pessoa fenomenal. Prestativo e paciente com a equipe, ajudava a todos, realiza as atividades e sempre tentava ir além, idealizando e trazendo novas sugestões e ideias. Ótima adição para qualquer time!!
+          </p>
+          <p class="rec-autor">Lúcio Matheus Ferreira do Rêgo</p>
+          <p class="rec-funcao">// Sistemas de Informações Geográficas · Advogado · Supervisionou Danrlei</p>
+        </article>
+
+        <article class="rec-card revelar rec-extra">
+          <p class="rec-texto">
+            O Danrlei é um técnico em informática comprometido, proativo em constante evolução! Tem muita facilidade em aprender e esta sempre disposto a novos desafios. Destaca-se em atendimento ao usuário pois é muito educado e atencioso. No período em que trabalhamos juntos foi notório o seu crescimento. Recomendo pois acredito que ele possa agregar valor em qualquer empresa em que ele passar.
           </p>
           <p class="rec-autor">Lívia Cunha</p>
           <p class="rec-funcao">// Profissional de Tecnologia da Informação</p>
@@ -1525,14 +1533,10 @@
 
         <article class="rec-card revelar rec-extra">
           <p class="rec-texto">
-            Descrevo Danrlei como um excelente profissional, se adapta
-            facilmente ao ambiente de trabalho, gosta de estar envolvido
-            diretamente nas atividades da equipe, tem facilidade em
-            aprender. Uma pessoa de boa índole, com bastante ética, e
-            vontade de crescer profissionalmente.
+            Descrevo Danrlei como um excelente profissional, se adapta facilmente ao ambiente de trabalho, gosta de estar envolvido diretamente nas atividades da equipe, tem facilidade em aprender. Uma pessoa de boa índole, com bastante ética, e vontade de crescer profissionalmente.
           </p>
           <p class="rec-autor">Marcilene da Silva Borges</p>
-          <p class="rec-funcao">// Supervisionou Danrlei diretamente</p>
+          <p class="rec-funcao">// Auxiliar Administrativo · Supervisionou Danrlei</p>
         </article>
       </div>
 
@@ -1581,24 +1585,24 @@
                 aria-expanded="false" aria-controls="emailOpcoes">
           <span>
             <span class="rotulo">E-MAIL</span>
-            <span class="valor">danrleyanajosas@gmail.com</span>
+            <span class="valor">danrlei.lucas.oliveira@gmail.com</span>
           </span>
           <span class="seta">+</span>
         </button>
 
         <div class="email-opcoes" id="emailOpcoes">
-          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=danrleyanajosas@gmail.com"
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=danrlei.lucas.oliveira@gmail.com"
              target="_blank" rel="noopener noreferrer">
             ✉ ABRIR NO GMAIL
           </a>
-          <a href="https://outlook.live.com/mail/0/deeplink/compose?to=danrleyanajosas@gmail.com"
+          <a href="https://outlook.live.com/mail/0/deeplink/compose?to=danrlei.lucas.oliveira@gmail.com"
              target="_blank" rel="noopener noreferrer">
             ✉ ABRIR NO OUTLOOK
           </a>
           <!-- Copia o endereço para a área de transferência
                (o JavaScript troca o texto para "COPIADO ✓") -->
           <button type="button" id="btnCopiarEmail"
-                  data-email="danrleyanajosas@gmail.com">
+                  data-email="danrlei.lucas.oliveira@gmail.com">
             ⧉ COPIAR E-MAIL
           </button>
         </div>
@@ -2234,7 +2238,16 @@
           efeito.iniciar();
         }
         redimensionar();
-        window.addEventListener("resize", redimensionar);
+        // ResizeObserver acompanha a altura da seção (ex.: "Ver mais"),
+        // para o fundo não esticar nem distorcer
+        if (typeof ResizeObserver !== "undefined") {
+          new ResizeObserver(function () {
+            if (cv.width !== cv.parentElement.offsetWidth ||
+                cv.height !== cv.parentElement.offsetHeight) redimensionar();
+          }).observe(cv.parentElement);
+        } else {
+          window.addEventListener("resize", redimensionar);
+        }
 
         // Sem IntersectionObserver, anima sempre (plano B);
         // com ele, começa pausada até a seção aparecer
@@ -2253,7 +2266,7 @@
               if (a.canvas === entrada.target) a.visivel = entrada.isIntersecting;
             });
           });
-        }, { threshold: 0.05 });
+        }, { threshold: 0 });
 
         animacoesSecoes.forEach(function (a) {
           observadorSecoes.observe(a.canvas);
