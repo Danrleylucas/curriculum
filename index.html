@@ -73,6 +73,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 
+  <!-- Aplica o tema salvo antes de a página aparecer (evita piscar) -->
+  <script>
+    try {
+      if (localStorage.getItem("tema") === "claro") document.documentElement.setAttribute("data-tema", "claro");
+    } catch (e) {}
+  </script>
+
   <style>
     /* ============================================================
        1. VARIÁVEIS GLOBAIS (design tokens)
@@ -85,11 +92,38 @@
       --branco: #f5f5f5;         /* texto principal */
       --cinza: #9a9a9a;          /* texto secundário */
       --linha: #262626;          /* bordas e divisórias sutis */
+      --rgb-fundo: 10, 10, 10;   /* fundo em RGB (transparências e canvas) */
+      --rgb-destaque: 237, 20, 91; /* destaque em RGB (brilhos e canvas) */
 
       --fonte-display: "Archivo", sans-serif;    /* títulos */
       --fonte-corpo: "Archivo", sans-serif;      /* parágrafos */
       --fonte-mono: "JetBrains Mono", monospace; /* detalhes técnicos */
+      color-scheme: dark;
     }
+
+    /* TEMA CLARO: ativado pelo botão sol/lua do menu.
+       Os nomes das variáveis são os mesmos do tema escuro; aqui
+       "--preto" vira o fundo branco e "--branco" vira o texto escuro.
+       EDITE AQUI: para mudar a cor de destaque, troque --magenta e
+       --rgb-destaque juntos. */
+    :root[data-tema="claro"] {
+      --preto: #ffffff;
+      --preto-card: #f6f6f7;
+      --magenta: #C4104C;
+      --branco: #16161a;
+      --cinza: #55555e;
+      --linha: #dcdce1;
+      --rgb-fundo: 255, 255, 255;
+      --rgb-destaque: 196, 16, 76;
+      color-scheme: light;
+    }
+    /* Texto sempre branco quando o botão está preenchido com a cor */
+    :root[data-tema="claro"] .btn-cheio:not(:hover),
+    :root[data-tema="claro"] .btn-vazio:hover,
+    :root[data-tema="claro"] .btn-ver-mais:hover,
+    :root[data-tema="claro"] .email-opcoes a:hover,
+    :root[data-tema="claro"] .email-opcoes button:hover { color: #ffffff; }
+    :root[data-tema="claro"] .email-opcoes button.copiado { color: #0f7a3d; border-color: #0f7a3d; background: none; }
 
     /* ============================================================
        2. RESET BÁSICO
@@ -131,7 +165,7 @@
       top: 0;
       width: 100%;
       z-index: 100;
-      background: rgba(10, 10, 10, 0.85);
+      background: rgba(var(--rgb-fundo), 0.85);
       -webkit-backdrop-filter: blur(10px); /* Safari/iPhone */
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--linha);
@@ -216,9 +250,9 @@
       z-index: 1;
       background: linear-gradient(
         to bottom,
-        rgba(10,10,10,0.55) 0%,
-        rgba(10,10,10,0.35) 45%,
-        rgba(10,10,10,0.95) 100%
+        rgba(var(--rgb-fundo), 0.55) 0%,
+        rgba(var(--rgb-fundo), 0.35) 45%,
+        rgba(var(--rgb-fundo), 0.95) 100%
       );
       pointer-events: none; /* não bloqueia cliques */
     }
@@ -291,12 +325,12 @@
     .btn-cheio:hover {
       background: transparent;
       color: var(--magenta);
-      box-shadow: 0 0 24px rgba(237, 20, 91, 0.5); /* brilho magenta */
+      box-shadow: 0 0 24px rgba(var(--rgb-destaque), 0.5); /* brilho magenta */
     }
-    .btn-vazio { background: rgba(10,10,10,0.5); color: var(--branco); }
+    .btn-vazio { background: rgba(var(--rgb-fundo), 0.5); color: var(--branco); }
     .btn-vazio:hover {
       background: var(--magenta);
-      box-shadow: 0 0 24px rgba(237, 20, 91, 0.5);
+      box-shadow: 0 0 24px rgba(var(--rgb-destaque), 0.5);
     }
 
     /* ANIMAÇÃO AO APERTAR: o botão "afunda" levemente ao ser
@@ -307,8 +341,8 @@
        um anel magenta se expande a partir do botão e some */
     .btn.pulsando { animation: pulso-btn 0.45s ease-out; }
     @keyframes pulso-btn {
-      0%   { box-shadow: 0 0 0 0 rgba(237, 20, 91, 0.6); }
-      100% { box-shadow: 0 0 0 22px rgba(237, 20, 91, 0); }
+      0%   { box-shadow: 0 0 0 0 rgba(var(--rgb-destaque), 0.6); }
+      100% { box-shadow: 0 0 0 22px rgba(var(--rgb-destaque), 0); }
     }
 
     /* Links de contato e chips também reagem ao toque */
@@ -788,6 +822,27 @@
     }
     .contato-item .seta { color: var(--magenta); font-size: 1.4rem; }
 
+    /* Botão sol/lua: troca o tema */
+    .btn-tema {
+      width: 38px;
+      height: 38px;
+      flex: none;
+      margin-left: 24px;
+      display: grid;
+      place-items: center;
+      background: none;
+      border: 1px solid var(--linha);
+      border-radius: 50%;
+      color: var(--branco);
+      cursor: pointer;
+    }
+    .btn-tema:hover { border-color: var(--magenta); color: var(--magenta); }
+    .btn-tema svg { width: 18px; height: 18px; }
+    .btn-tema .lua { display: none; }
+    :root[data-tema="claro"] .btn-tema .lua { display: block; }
+    :root[data-tema="claro"] .btn-tema .sol { display: none; }
+    .nav-links { margin-left: auto; }
+
     /* Botão que pausa/retoma os fundos animados */
     .btn-fundos {
       position: fixed;
@@ -797,7 +852,7 @@
       width: 40px;
       height: 40px;
       border-radius: 50%;
-      background: rgba(10, 10, 10, 0.85);
+      background: rgba(var(--rgb-fundo), 0.85);
       border: 1px solid var(--linha);
       color: var(--branco);
       font-family: var(--fonte-mono);
@@ -823,8 +878,9 @@
     /* ============================================================
        12. RESPONSIVIDADE (CELULAR)
        ============================================================ */
-    @media (max-width: 768px) {
-      .menu-btn { display: block; }
+    @media (max-width: 1000px) {
+      .menu-btn { display: block; order: 3; margin-left: 14px; }
+      .btn-tema { margin-left: auto; }
 
       .nav-links {
         display: none;
@@ -909,6 +965,12 @@
         <li><a href="#recomendacoes">Recomendações</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
+
+      <!-- Troca entre tema escuro e claro -->
+      <button type="button" class="btn-tema" id="btnTema" aria-label="Mudar para tema claro" title="Mudar para tema claro">
+        <svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+        <svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      </button>
     </nav>
   </header>
 
@@ -1729,6 +1791,42 @@
        no navegador do visitante.
        ------------------------------------------------------------ */
     var fundosAtivos = true;
+
+    /* Cores usadas nos canvas: lidas do CSS para seguir o tema */
+    var cores = { fundo: "10, 10, 10", destaque: "237, 20, 91", texto: "#f5f5f5" };
+    function lerCores() {
+      var css = getComputedStyle(document.documentElement);
+      cores.fundo = css.getPropertyValue("--rgb-fundo").trim() || cores.fundo;
+      cores.destaque = css.getPropertyValue("--rgb-destaque").trim() || cores.destaque;
+      cores.texto = css.getPropertyValue("--branco").trim() || cores.texto;
+    }
+    rodarSeguro("cores do tema", lerCores);
+
+    /* BOTÃO DE TEMA: o escuro é o padrão; a escolha do visitante
+       fica salva no navegador dele. */
+    rodarSeguro("botao de tema", function () {
+      var raiz = document.documentElement;
+      var btn = document.getElementById("btnTema");
+      function rotular() {
+        var r = raiz.getAttribute("data-tema") === "claro" ? "Mudar para tema escuro" : "Mudar para tema claro";
+        btn.title = r;
+        btn.setAttribute("aria-label", r);
+      }
+      rotular();
+      btn.addEventListener("click", function () {
+        var claro = raiz.getAttribute("data-tema") !== "claro";
+        if (claro) raiz.setAttribute("data-tema", "claro");
+        else raiz.removeAttribute("data-tema");
+        try { localStorage.setItem("tema", claro ? "claro" : "escuro"); } catch (e) {}
+        rotular();
+        lerCores();
+        // Apaga o rastro desenhado com as cores do tema anterior
+        document.querySelectorAll("canvas").forEach(function (c) {
+          c.getContext("2d").clearRect(0, 0, c.width, c.height);
+        });
+      });
+    });
+
     rodarSeguro("botao dos fundos", function () {
       var btn = document.getElementById("btnFundos");
       try { fundosAtivos = localStorage.getItem("fundos") !== "off"; } catch (e) {}
@@ -2072,7 +2170,7 @@
       function desenharMatrix() {
         if (!fundosAtivos) return; // pausado pelo botão
         // Véu preto translúcido = rastro que vai apagando
-        ctx.fillStyle = "rgba(10, 10, 10, 0.08)";
+        ctx.fillStyle = "rgba(" + cores.fundo + ", 0.08)";
         ctx.fillRect(0, 0, canvas.width, canvas.height);
         ctx.font = TAMANHO_FONTE + "px monospace";
 
@@ -2081,7 +2179,7 @@
           var x = i * TAMANHO_FONTE;
           var y = gotas[i] * TAMANHO_FONTE;
           // 10% de chance de "faísca" branca; o resto em magenta
-          ctx.fillStyle = Math.random() > 0.9 ? "#ffffff" : "#ED145B";
+          ctx.fillStyle = Math.random() > 0.9 ? cores.texto : "rgb(" + cores.destaque + ")";
           ctx.fillText(char, x, y);
           if (y > canvas.height && Math.random() > 0.975) gotas[i] = 0;
           gotas[i]++;
@@ -2107,7 +2205,7 @@
     rodarSeguro("animacoes das secoes", function () {
 
       // Cor magenta com transparência variável
-      function magenta(alpha) { return "rgba(237, 20, 91, " + alpha + ")"; }
+      function magenta(alpha) { return "rgba(" + cores.destaque + ", " + alpha + ")"; }
 
       /* EFEITO "REDE": pontos em movimento; os próximos se conectam */
       function criarRede(canvas, ctx) {
@@ -2213,7 +2311,7 @@
           }
         }
         function desenhar() {
-          ctx.fillStyle = "rgba(10, 10, 10, 0.12)";
+          ctx.fillStyle = "rgba(" + cores.fundo + ", 0.12)";
           ctx.fillRect(0, 0, canvas.width, canvas.height);
           ctx.font = "14px monospace";
           colunasBits.forEach(function (col, i) {
