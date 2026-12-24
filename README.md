@@ -7,4 +7,4 @@ Site de portfólio profissional com foco em **Segurança da Informação e GRC**
 ## Contato
 
 - LinkedIn: [linkedin.com/in/danrleylucas](https://www.linkedin.com/in/danrleylucas/)
-- E-mail: danrlei.lucas.oliveira@gmail.com
+- E-mail: danrleyanajosas@gmail.com
