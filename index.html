@@ -635,6 +635,8 @@
        ficam escondidas. Quando o JavaScript adiciona .expandida na
        grade (clique no botão), todas aparecem. */
     .rec-extra { display: none; }
+    /* Projetos: do 7º em diante ficam atrás do "Ver mais projetos" */
+    body.js-ativo .projetos-grid:not(.expandida) .projeto-extra { display: none; }
     .recs-grid.expandida .rec-extra { display: block; }
 
     /* Botão "Ver mais / Ver menos" centralizado abaixo da grade */
@@ -1277,7 +1279,7 @@
           </div>
         </article>
 
-        <article class="projeto-card revelar">
+        <article class="projeto-card revelar projeto-extra">
           <span class="projeto-num">// 07</span>
           <h3>Monitoramento de Redes com Zabbix</h3>
           <p class="projeto-meta">ABR - JUL 2020 · CETAM</p>
@@ -1296,6 +1298,11 @@
 
 
         </div>
+
+      <!-- Botão que revela os demais projetos (.projeto-extra) -->
+      <button type="button" class="btn-ver-mais" id="btnVerProjetos" aria-expanded="false">
+        Ver mais projetos +
+      </button>
     </div>
   </section>
 
@@ -1812,6 +1819,24 @@
         // meio da página)
         if (!expandiu) {
           document.getElementById("recomendacoes").scrollIntoView({
+            behavior: reduzirMovimento ? "auto" : "smooth"
+          });
+        }
+      });
+    });
+
+    /* ------------------------------------------------------------
+       4b. "VER MAIS" DOS PROJETOS (mesma lógica das recomendações)
+       ------------------------------------------------------------ */
+    rodarSeguro("ver mais projetos", function () {
+      var btn = document.getElementById("btnVerProjetos");
+      var grade = document.querySelector(".projetos-grid");
+      btn.addEventListener("click", function () {
+        var expandiu = grade.classList.toggle("expandida");
+        btn.textContent = expandiu ? "Ver menos projetos −" : "Ver mais projetos +";
+        btn.setAttribute("aria-expanded", expandiu ? "true" : "false");
+        if (!expandiu) {
+          document.getElementById("projetos").scrollIntoView({
             behavior: reduzirMovimento ? "auto" : "smooth"
           });
         }
